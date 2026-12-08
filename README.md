@@ -2,7 +2,7 @@
 
 An end-to-end machine learning classification and data visualization project built with **Python**, **scikit-learn**, and **Plotly**, deployed as an interactive static web dashboard via GitHub Pages.
 
-🔗 **Live Interactive Dashboard:** https://github.io
+🔗 **Live Interactive Dashboard:** https://boomir2924-byte.github.io/palmer-penguins-classifier/
 
 
 ---
